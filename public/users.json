@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Singh",
+    "email": "aarav.singh@example.com",
+    "phone": "+91-9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+91-9876543211"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Patel",
+    "email": "rahul.patel@example.com",
+    "phone": "+91-9876543212"
+  },
+  {
+    "id": 4,
+    "name": "Anjali Verma",
+    "email": "anjali.verma@example.com",
+    "phone": "+91-9876543213"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Kumar",
+    "email": "vikram.kumar@example.com",
+    "phone": "+91-9876543214"
+  },
+  {
+    "id": 6,
+    "name": "Neha Desai",
+    "email": "neha.desai@example.com",
+    "phone": "+91-9876543215"
+  }
+]
